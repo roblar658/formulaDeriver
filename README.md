@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Symbolsk Formelutleder (Universitetsfysikk)
 
 En Python 3-applikasjon med **moderne Tkinter GUI** og **innebygd LaTeX-rendring** som automatisk utleder formler fra gitte aksiomer og differensialrelasjoner ved hjelp av **ren symbolsk matematikk** (SymPy — ingen numerikk eller flyttall).
