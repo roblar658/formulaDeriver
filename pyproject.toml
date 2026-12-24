@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "symbolsk-formelutleder"
+version = "2.1.0"
+description = "Rent symbolsk formelutleder med moderne Tkinter GUI og LaTeX-rendering for universitetsfysikk"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "sympy>=1.6",
+    "matplotlib>=3.5",
+]
+
+[project.scripts]
+symbolsk-formelutleder = "main:main"
