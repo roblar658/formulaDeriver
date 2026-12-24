@@ -20,4 +20,27 @@ En Python 3-applikasjon med **moderne Tkinter GUI** og **innebygd LaTeX-rendring
 5. **Moderne fysikk:** Fotoner, de Broglie, spesiell relativitet og radioaktivt henfall med halveringstid.
 6. **Fluidmekanikk:** Hydrostatisk trykk, kontinuitetsligningen, Arkimedes' lov og Bernoullis ligning.
 
+## Installasjon og kjøring
 
+```bash
+pip install -r requirements.txt
+```
+
+Start moderne GUI:
+
+```bash
+python3 main.py
+```
+
+Kjør symbolsk test i terminalen:
+
+```bash
+python3 main.py --test
+python3 main.py --test --category Elektromagnetisme
+```
+
+Kjør alle enhetstester (`unittest`):
+
+```bash
+python3 -m unittest discover -s tests -v
+```
