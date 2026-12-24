@@ -1,11 +1,16 @@
 
-## Bilder
-
-<img width="959" height="566" alt="image" src="https://github.com/user-attachments/assets/92c12035-4281-4c03-a414-be8eb3741acc" />
 
 # Symbolsk Formelutleder (Universitetsfysikk)
 
 En Python 3-applikasjon med **moderne Tkinter GUI** og **innebygd LaTeX-rendring** som automatisk utleder formler fra gitte aksiomer og differensialrelasjoner ved hjelp av **ren symbolsk matematikk** (SymPy — ingen numerikk eller flyttall).
+
+
+## Bilder
+
+<img width="959" height="567" alt="image" src="https://github.com/user-attachments/assets/d80dba94-b8e7-4e61-9399-b9e606073738" />
+<img width="959" height="566" alt="image" src="https://github.com/user-attachments/assets/92c12035-4281-4c03-a414-be8eb3741acc" />
+<img width="959" height="548" alt="image" src="https://github.com/user-attachments/assets/a6e10ab5-512e-4144-906f-65f954fda002" />
+<img width="959" height="564" alt="image" src="https://github.com/user-attachments/assets/a314d103-b06d-42a4-abea-6800c5caf710" />
 
 ## Nytt i v2.1 (Moderne visning & brukervennlighet)
 
