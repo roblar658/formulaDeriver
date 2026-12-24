@@ -11,6 +11,9 @@ En Python 3-applikasjon med **moderne Tkinter GUI** og **innebygd LaTeX-rendring
 <img width="959" height="566" alt="image" src="https://github.com/user-attachments/assets/92c12035-4281-4c03-a414-be8eb3741acc" />
 <img width="959" height="548" alt="image" src="https://github.com/user-attachments/assets/a6e10ab5-512e-4144-906f-65f954fda002" />
 <img width="959" height="564" alt="image" src="https://github.com/user-attachments/assets/a314d103-b06d-42a4-abea-6800c5caf710" />
+<img width="959" height="561" alt="image" src="https://github.com/user-attachments/assets/7a2880b4-72e6-4370-9b97-6cd1d4205a62" />
+<img width="953" height="560" alt="image" src="https://github.com/user-attachments/assets/2ab7d02a-f0b6-44c7-872a-d1338869b4bb" />
+
 
 ## Nytt i v2.1 (Moderne visning & brukervennlighet)
 
