@@ -21,5 +21,3 @@ En Python 3-applikasjon med **moderne Tkinter GUI** og **innebygd LaTeX-rendring
 6. **Fluidmekanikk:** Hydrostatisk trykk, kontinuitetsligningen, Arkimedes' lov og Bernoullis ligning.
 
 
-# formulaDeriver
->>>>>>> 510ca1fe6e8db5a5ef1db50d06d4da10d1ad3ed97c456db66ff284e25bbf1124
