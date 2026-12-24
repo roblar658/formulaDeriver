@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Symbolsk Formelutleder (Universitetsfysikk)
 
 En Python 3-applikasjon med **moderne Tkinter GUI** og **innebygd LaTeX-rendring** som automatisk utleder formler fra gitte aksiomer og differensialrelasjoner ved hjelp av **ren symbolsk matematikk** (SymPy — ingen numerikk eller flyttall).
@@ -43,3 +44,6 @@ Kjør alle enhetstester (`unittest`):
 ```bash
 python3 -m unittest discover -s tests -v
 ```
+=======
+# formulaDeriver
+>>>>>>> 510ca1fe6e8db5a5ef1db50d06d4da10d1ad3ed97c456db66ff284e25bbf1124
